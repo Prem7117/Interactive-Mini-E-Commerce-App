@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="A demo mini shop with a persistent shopping cart.">
+
+    <title>Mini Shop</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+    <header class="topbar">
+
+        <a class="brand" href="#">
+            Mini Shop
+        </a>
+
+        <a href="#cart-section">
+            Cart
+            <span id="cart-count">0</span>
+        </a>
+
+    </header>
+
+    <main class="container">
+
+        <section class="intro">
+
+            <p class="eyebrow">
+                DEMO STORE
+            </p>
+
+            <h1>
+                Useful things for your desk
+            </h1>
+
+            <p>
+                Choose an item and add it to your shopping cart.
+            </p>
+
+        </section>
+
+        <section>
+
+            <h2>Products</h2>
+
+            <div id="products" class="products"></div>
+
+        </section>
+
+        <section id="cart-section" class="cart-section">
+
+            <h2>Your Cart</h2>
+
+            <div id="cart-items"></div>
+
+            <div class="totals">
+
+                <p>
+                    Subtotal:
+                    <strong id="subtotal">₹0.00</strong>
+                </p>
+
+                <p>
+                    Delivery:
+                    <strong id="delivery">₹0.00</strong>
+                </p>
+
+                <p class="grand-total">
+                    Grand total:
+                    <strong id="total">₹0.00</strong>
+                </p>
+
+                <button id="checkout-button" type="button">
+                    Preview Checkout
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <dialog id="checkout-dialog">
+
+        <h2>Order Preview</h2>
+
+        <p id="checkout-summary"></p>
+
+        <p class="notice">
+            Demo only — no payment will be taken
+            and no card details are requested.
+        </p>
+
+        <form method="dialog">
+
+            <button>
+                Close
+            </button>
+
+        </form>
+
+    </dialog>
+
+    <footer>
+        Mini Shop · Portfolio Practice Project
+    </footer>
+
+</body>
+
+</html>
